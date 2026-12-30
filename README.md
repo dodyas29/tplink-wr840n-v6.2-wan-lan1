@@ -15,6 +15,9 @@ tidak dipakai.
 - Perbaikan firmware: default network/wireless di-bake dengan benar, IPv6/ULA
   dimatikan, generator ULA dinonaktifkan, dan override MAC WAN invalid
   (`macaddr ':'`) dihapus.
+- LED WAN: default firmware membawa `orange:wan` kedip 500ms saat port WAN 0
+  tanpa link (`/etc/init.d/wan-led`); untuk varian WAN-via-LAN1, gunakan
+  template `config/wan-lan1/system` dan `config/wan-lan1/wan-led` (port 1).
 - Checksum: lihat `firmware/sha256sums.txt`.
 
 ## Peta Port dan VLAN
