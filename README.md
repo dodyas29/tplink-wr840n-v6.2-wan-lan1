@@ -12,6 +12,9 @@ tidak dipakai.
 - Versi: OpenWrt SNAPSHOT `r14731-b90a4a8e08`
 - Kernel: `5.4.72`, libc: musl `1.1.24`, arsitektur: `mipsel_24kc`
 - Flash: 4MB; image sudah termasuk LuCI.
+- Perbaikan firmware: default network/wireless di-bake dengan benar, IPv6/ULA
+  dimatikan, generator ULA dinonaktifkan, dan override MAC WAN invalid
+  (`macaddr ':'`) dihapus.
 - Checksum: lihat `firmware/sha256sums.txt`.
 
 ## Peta Port dan VLAN
